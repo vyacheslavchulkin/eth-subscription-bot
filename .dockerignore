@@ -1,0 +1,7 @@
+.git
+.git*
+Dockerfile
+docker-compose.yml
+.env
+.npmrc
+*.sqlite3

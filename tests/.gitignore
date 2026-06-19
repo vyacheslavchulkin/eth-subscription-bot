@@ -1,0 +1,7 @@
+# Test coverage reports
+coverage/
+.nyc_output/
+
+# Test temporary files
+*.test.db
+*.spec.db

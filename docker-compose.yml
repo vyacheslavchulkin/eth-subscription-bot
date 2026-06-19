@@ -1,0 +1,13 @@
+version: "3"
+
+services:
+  eth_subscription_bot:
+    user: "${DOCKER_USER:-1000:1000}"
+    container_name: eth_subscription_bot
+    build:
+      dockerfile: Dockerfile
+      context: .
+    volumes:
+      - ../data/.env:/app/.env
+      - ../data/database.sqlite3:/app/database.sqlite3
+    restart: always
